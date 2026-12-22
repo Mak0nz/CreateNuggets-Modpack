@@ -1,13 +1,13 @@
 name = "Pool and Billiards Resourcepack"
-filename = "Pool-Resourcepack-v1.3.6-mc1.21plus.zip"
+filename = "Pool-Resourcepack-v1.3.8-mc1.21plus.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/mdBvgTLC/versions/zowISxI2/Pool-Resourcepack-v1.3.6-mc1.21plus.zip"
+url = "https://cdn.modrinth.com/data/mdBvgTLC/versions/QZZmgGci/Pool-Resourcepack-v1.3.8-mc1.21plus.zip"
 hash-format = "sha512"
-hash = "f09ac15d8cc620c103ae5c570472420668092d3d854a8c7f8c84f172c3301995d94b55124044f3ae0632d7c603cc37ee015cbc59a1b715f3d5f8413914e138c6"
+hash = "f016eea53350ceef06ba37ad72e30b016ea0b8951fea3d503bf390f59d99c0bbec2e8f342054145328723b1a2f73ec6c9434ba6ad4891b9907b94f6e26f2f5cc"
 
 [update]
 [update.modrinth]
 mod-id = "mdBvgTLC"
-version = "zowISxI2"
+version = "QZZmgGci"

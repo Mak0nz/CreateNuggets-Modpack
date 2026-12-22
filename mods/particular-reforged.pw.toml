@@ -1,13 +1,13 @@
 name = "Particular ✨ Reforged"
-filename = "particular-1.21.1-NeoForge-1.5.7.jar"
+filename = "particular-1.21.1-NeoForge-1.6.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/pYFUU6cq/versions/WyRBAcBf/particular-1.21.1-NeoForge-1.5.7.jar"
+url = "https://cdn.modrinth.com/data/pYFUU6cq/versions/uxteaTuj/particular-1.21.1-NeoForge-1.6.3.jar"
 hash-format = "sha512"
-hash = "11b73aa3782159950d09fcf7ffaabb97cb4697ba645a5b8c6c82a0c8f07bc0bba7e43a43c927c0d00ac1bebac70a92433177d592649518c22899a23f78b14f9b"
+hash = "60b112536c1805fc489ccbe26cc8b7fe9f760149cbb013dd4168f61c185c2c28feef8e1dec6b4d2c3740a3906fe0c49e9bf7cc7cc00f33ad0b2f262953c24f25"
 
 [update]
 [update.modrinth]
 mod-id = "pYFUU6cq"
-version = "WyRBAcBf"
+version = "uxteaTuj"

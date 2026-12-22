@@ -1,13 +1,13 @@
 name = "Simple Menu"
-filename = "simplemenu-1.21.1-2.4.jar"
+filename = "simplemenu-1.21.1-2.5.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/6pdhya1q/versions/UJ30MYrb/simplemenu-1.21.1-2.4.jar"
+url = "https://cdn.modrinth.com/data/6pdhya1q/versions/sSf7ALfP/simplemenu-1.21.1-2.5.jar"
 hash-format = "sha512"
-hash = "2f912c3ba18339b217057f6c84ef323eb4aec32fa624c2364f86a523a621041bf14daaf96ffaaabdea3ae8c78d67bdb4ed4c4c5afbd80e5ffe73ca6a1e3d5136"
+hash = "ff1878cdf9881e07179961c35da759b5e0741edb28f7fb99f3a656d9ef47e3916269f5f27c83ca07088200cbcf909e111f51c49a6d64225778060fcd50ab7955"
 
 [update]
 [update.modrinth]
 mod-id = "6pdhya1q"
-version = "UJ30MYrb"
+version = "sSf7ALfP"

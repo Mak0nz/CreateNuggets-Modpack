@@ -13,7 +13,7 @@ function spawnQuestNpc(level, x, y, z) {
 
   npc.mergeNbt({
     PersistenceRequired: 1,
-    CustomName: '{"text":"Netahaquests","color":"gold"}',
+    CustomName: '{"text":"Netheryahu","color":"gold"}',
     CustomNameVisible: 1,
   });
 
@@ -89,7 +89,9 @@ ItemEvents.entityInteracted((event) => {
 
   try {
     // Console permissions, so this works even once /missions is op-only
-    event.server.runCommandSilent(`execute as ${event.player.username} run missions`);
+    event.server.runCommandSilent(
+      `execute as ${event.player.username} run missions`,
+    );
   } catch (error) {
     console.error("[mission_npc] couldn't run /missions: " + error);
   }

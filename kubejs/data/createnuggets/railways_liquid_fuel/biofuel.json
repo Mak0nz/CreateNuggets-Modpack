@@ -1,0 +1,4 @@
+{
+  "fluids": ["createaddition:bioethanol", "immersiveengineering:biodiesel"],
+  "fuel_ticks": 900
+}

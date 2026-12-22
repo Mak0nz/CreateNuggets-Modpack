@@ -1,3 +1,148 @@
+## 26.12.22
+
+**Fixes:**
+
+- Improved startup by 38%
+- mission_npc entity now invulnerable to all damage except /kill command
+- misson_npc can no longer be pushed
+- Weather no longer skips after sleep
+- TrafficCraft custom create automatization recipes
+- Dripstone crosscraftable recipes
+- Removed default Stellarity, Bettervillagers & Stoneholm join message
+
+**Removed:**
+
+- EasyTeams Datapack
+- Xaero Map Regions
+
+**Updated:**
+
+- Polymorphic Refined Storage 1.3.0
+- Vanilla Backport 1.2.2
+- DragonLib 3.1.0b3
+- Traveler's Backpack 10.1.43
+- KubeJS 2101.7.2-381
+- Complementary Reimagined 5.10
+- Kotlin for Forge 5.13.0
+- Corpse 1.1.22
+- C: LTAB 4.1.1
+- Architectury API 13.0.12
+- Just Zoom 3.1.0
+- Pool and Billiards 1.3.8
+- C: Cobblestone 1.5.1
+- Colorwheel 1.3.3
+- C: Testosterone 2.1.2
+- C: Aeronatics 1.3.3
+- C: Avionics 0.7.0
+- Contraption Lights 1.6.2
+- Cynosure 1.0.7
+- Not Enough Animations 1.12.7
+- Supplementaries 4.1.7
+- Moonlight Lib 3.9.6
+- Estrogen 6.0.13
+- Particular Reforged 1.6.3
+- EMF 3.3.16
+- ETF 7.2.10
+- Stone Zone 2.11.23
+- Ars Nouveau 5.14.0
+- C: Blueprinted 2.2.6
+- Fzzy Config 0.7.7f1
+- Aero Climbable Ropes 2.2.3
+- C: Encased 1.10.1-f1
+- Cubes Without Borders 5.0.1
+- CreativeCore 2.13.59
+- RSInfinityBooster 2.0.0
+- Zeta 1.1-41
+- Quark 4.1-490
+- SuperMartijn642's Core Lib 1.1.29
+- TRMT 0.6.0
+- Euphoria Patches 1.11.7-r5.10.1
+- Wood Good 2.11.64
+- Better Library 1.0.113
+- Not Enough Glyphs 4.6.4
+- GeckoLib 4.9.6
+- Amendments 2.3.7
+- Corpse x Curios API Compat 4.2.1
+- Right Click Harvest 4.7.2
+- Companion 6.3.1
+- Sound Physics Remastered 1.5.5
+- Puzzles Lib 21.1.66
+- ModernFix 5.28.0
+- Platform 1.4.2
+- Entity Culling 1.12.3
+- KOTS 2.16.13
+- C: Copycats+ 3.0.11
+- C: Coasters Simulated 0.1.6
+- Particle Rain 4.0.5
+- Collective 9.4
+- Immersive Paintings 0.8.2
+- Name Formatting Station 2.10
+- JEI 19.76.1.484
+- MineColonies 1.1.1448
+- Domum Ornamentum 1.0.237
+- Structurize 1.0.840
+- Ars Elemental 0.7.12.4
+- C: Railway Navigator 0.10.1
+- Distant Horizons 3.4.1
+- Fragmentum 5.6.0
+- Fusion 1.3.18
+- 3D Skin Layers 1.12.0
+- C: Connected 1.3.4
+- TxniLib 2.1.0
+- LambDynamicLights 4.8.12
+- NotEnoughAnimations 1.12.8
+- Controlling 19.0.7
+- Stoneholm 3.1.2
+- Jade 15.11.0
+- Horseman 1.5.15
+- Redirected 2.0.1
+- Emojiful 5.2.5
+- Kiwi 15.8.9
+- AmbientSounds 6.4.0
+- BadOptimizations 3.0.1
+- Grim kingdoms: structures & ruins 2.0.5
+- Inventory Mending 2.0
+- Ars zero 2.1.0
+- Cloth Config API 15.0.166
+- Fast IP Ping 1.0.13
+- Rechiseled 1.3.0
+- C: Better Villagers 2.1.1
+- Cupboard 4.4
+- Achievement Optimizer 3.0.0
+- Drip Sounds 0.6.4
+- Simple Menu 2.5
+- C: Train Doors 4.0.0b1
+- BaguetteLib 2.0.9
+- EntityJs 1.5.4
+- Almost Unified 1.5.0
+- Scarecrows' Territory 1.2.0
+
+**Added:**
+
+- Concrete Lib 1.0.0
+- MezzConfig 0.7.5
+- TCDCommons API 3.12.8
+- Better Statistics Screen 3.13.9
+- C: Station Essentials 1.1.3
+- Keybindjs 2101-1.0.1
+- C Aeronatics: Automated Logistics 0.7.0
+- C: Decals 1.2.0
+- Immersive Seasons 3.0.4
+- CA: Portable Engine Liquid Fuel 2.0.0
+- C: Filters Anywhere 2.8.0
+- Refined Utils 1.0.0
+- C: Train Parts 0.7.1
+- OPAC 0.33.0
+- OPAC Essentials 2.3-hotfix
+- OPAC Bonus Claims 1.2.0
+- OPAC BlueMap 1.2.1
+- Cable Facades 2.1.4
+- Particle Core 0.3.3
+- Quick Pack 1.5.2
+- Immersive Optimization 0.3.0
+- Not Enough Recipe Book 0.6.2.1
+- OctoLib 0.6.3.3
+
 ## 26.10.21
 
 **Removed:**

@@ -1,13 +1,13 @@
 name = "Every Compat (Stone Zone)"
-filename = "stonezone-1.21-2.11.20-neoforge.jar"
+filename = "stonezone-1.21-2.11.23-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/uYwn8IP5/versions/A7WDcVtt/stonezone-1.21-2.11.20-neoforge.jar"
+url = "https://cdn.modrinth.com/data/uYwn8IP5/versions/Z78XWAnP/stonezone-1.21-2.11.23-neoforge.jar"
 hash-format = "sha512"
-hash = "bff2b392ac6f5f6e842b8edb089614de3d20064dc8edef862fefcfeb03c4ff6c2c26b5524119031c12eb18682b612559276295bd206f1bc9207a1244cc9d5366"
+hash = "6e28673e9251cc8c086ba88ccd3281d8aabf59ac7dd66871b09d9a46c51e05233ba377cf16efbdd5e05a48ed2e5e4c57bfc96926097c1dd04fc17ab0b523bdac"
 
 [update]
 [update.modrinth]
 mod-id = "uYwn8IP5"
-version = "A7WDcVtt"
+version = "Z78XWAnP"

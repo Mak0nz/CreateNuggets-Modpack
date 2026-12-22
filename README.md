@@ -60,7 +60,3 @@ Also they don't fit the "forever world with friends" concept of the pack, as the
 Modpack created using [PW-GUI](https://github.com/AmberIsFrozen/PW-GUI).
 
 _Custom modpack manager tool comming soon!_
-
----
-
-_Minecraft and the Minecraft logo are trademarks of Mojang Studios._

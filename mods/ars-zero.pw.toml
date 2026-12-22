@@ -1,13 +1,13 @@
 name = "Ars Zero"
-filename = "ars_zero-1.21.1-2.0.2.jar"
+filename = "ars_zero-1.21.1-2.1.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0"
+hash = "2d7ec05b094915618b54b3ef0f88ed12c1d5bd7a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8703997
+file-id = 9981253
 project-id = 1377482

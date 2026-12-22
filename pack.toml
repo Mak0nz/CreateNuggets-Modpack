@@ -1,13 +1,13 @@
 name = "CreateNuggets"
 author = "Mak0nz"
-version = "26.10.21"
+version = "26.12.22"
 description = "A Create transport-first oriented modpack"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "86c9ed5b357b3632f4df8d1bb3310f279f727c4c49762887f14a7bcd5327a955"
+hash = "30445edbb53bc75cfb5c158f58942b9692587cf184f0afc2400af20e63d5a7e2"
 
 [versions]
 minecraft = "1.21.1"

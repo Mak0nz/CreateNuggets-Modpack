@@ -1,13 +1,13 @@
 name = "Redirected"
-filename = "redirected-neoforge-1.0.0-1.21.1.jar"
+filename = "redirected-2.0.1+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hhnR8xqU/versions/B9DLRbbX/redirected-neoforge-1.0.0-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/hhnR8xqU/versions/pXGlNbru/redirected-2.0.1%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "029439eed72acb8501f06fd934da24a4a71290500bf2754cd1d497ed9fff380b0aff7f78b076a6a44fbaae31fa2313101ea622a83c3fafba748db70c8de7a530"
+hash = "1522d9bd8ac7ad0cec85c0adaa85699d8497515b36b2cd1f449166528ecbb807573063983ef994e459216aea8ebe71e18e758a02641ba0182001d322d0b27d65"
 
 [update]
 [update.modrinth]
 mod-id = "hhnR8xqU"
-version = "B9DLRbbX"
+version = "pXGlNbru"

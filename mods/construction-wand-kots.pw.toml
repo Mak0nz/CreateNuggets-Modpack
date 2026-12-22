@@ -1,13 +1,13 @@
 name = "Construction Wand - KOTS"
-filename = "constructionwand-kots-1.21.1-2.16.12.jar"
+filename = "constructionwand-kots-1.21.1-2.16.13.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/76H3XX6b/versions/cFpoCw3t/constructionwand-kots-1.21.1-2.16.12.jar"
+url = "https://cdn.modrinth.com/data/76H3XX6b/versions/eXcxXIMi/constructionwand-kots-1.21.1-2.16.13.jar"
 hash-format = "sha512"
-hash = "37a21a3ab8662400a508e2319a21a344976d7f6698b86eac9f6a648619f605626d3e3aca3e65820e35ed8aa73894a463b2cd22d6b94a51cda7b377dc4437522e"
+hash = "2c1fdb808a253df366f81aed50894119978d43cb8bbd33f28e1307404a73dc5bd56572c935bc6013e18aaa0f78c63bbb9817e27fbfecb99bfc2ece3bd5121a0f"
 
 [update]
 [update.modrinth]
 mod-id = "76H3XX6b"
-version = "cFpoCw3t"
+version = "eXcxXIMi"

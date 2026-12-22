@@ -1,13 +1,13 @@
 name = "Scarecrows' Territory"
-filename = "scarecrowsterritory-1.1.12-neoforge-mc1.21.jar"
+filename = "scarecrowsterritory-1.2.0-neoforge-mc1.21.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1RaTTUPz/versions/iWswMfgf/scarecrowsterritory-1.1.12-neoforge-mc1.21.jar"
+url = "https://cdn.modrinth.com/data/1RaTTUPz/versions/tTdWYF78/scarecrowsterritory-1.2.0-neoforge-mc1.21.jar"
 hash-format = "sha512"
-hash = "0ea53db62b56b997db5f15181e9adb3d3d4f4970c254afbc048f5a6481d36186de48fedb7536b2e8cde74f3f8bc7d939339853e05e2c365a32d8f19794cbcd87"
+hash = "691ff9aeaa299a2ecb906fb4be6d71a3b238201bff1acf1fd35b620a83a665afc40cd4401a5c04fabdd87642ef5d928d7204515b52f046f6b6870c14c73615e9"
 
 [update]
 [update.modrinth]
 mod-id = "1RaTTUPz"
-version = "iWswMfgf"
+version = "tTdWYF78"

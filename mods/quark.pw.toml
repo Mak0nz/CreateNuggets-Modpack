@@ -1,13 +1,13 @@
 name = "Quark"
-filename = "Quark-4.1-487.jar"
+filename = "Quark-4.1-490.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qnQsVE2z/versions/18h0L19k/Quark-4.1-487.jar"
+url = "https://cdn.modrinth.com/data/qnQsVE2z/versions/EAcIW3dC/Quark-4.1-490.jar"
 hash-format = "sha512"
-hash = "0d1869d5d912e4f36d5e7c62acb9720cdb8c163911f09dad8f9eb3592bde4e1b25d664a8ed24d9002cb77ae6fd2f37768d3a97b779e7f9d84c567de83c9599f2"
+hash = "21ca6eb4a94ec62bb58e4d67d685e9c50564692159744c8a69f52650691c75b0f0b7040a39383f7299cae3c180e02097cd6db68a6957ab9b21a46549235438a2"
 
 [update]
 [update.modrinth]
 mod-id = "qnQsVE2z"
-version = "18h0L19k"
+version = "EAcIW3dC"

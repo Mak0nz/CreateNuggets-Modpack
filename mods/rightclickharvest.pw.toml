@@ -1,13 +1,12 @@
 name = "RightClickHarvest"
-filename = "rightclickharvest-neoforge-4.6.1+1.21.1.jar"
-side = "server"
+side = "both"
+filename = "rightclickharvest-neoforge-4.7.2-1.21.1.jar"
 
-[download]
-url = "https://cdn.modrinth.com/data/Cnejf5xM/versions/djt0zS53/rightclickharvest-neoforge-4.6.1%2B1.21.1.jar"
-hash-format = "sha512"
-hash = "909cc4aba3ed535bb65c4cf285725907f100c0ebbcb619b1c861338b7993a020f0aef953bebeeb74920304c5a80e9cd07654aa5f885a5995824da7cf6784bf42"
-
-[update]
 [update.modrinth]
 mod-id = "Cnejf5xM"
-version = "djt0zS53"
+version = "HyE2GtVg"
+
+[download]
+hash-format = "sha512"
+url = "https://cdn.modrinth.com/data/Cnejf5xM/versions/HyE2GtVg/rightclickharvest-neoforge-4.7.2-1.21.1.jar"
+hash = "3179d1677baef40328ad3c46be047b6e00a0b3f8cb0a2ea3fd398642ad37d58b985b58463a5ef9cb90a26c76a1ac4dcf2707e05ac55baa1f332a208fa29ca632"

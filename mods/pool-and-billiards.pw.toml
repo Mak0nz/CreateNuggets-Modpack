@@ -1,13 +1,13 @@
 name = "Pool and Billiards"
-filename = "pool-and-billiards-v1.3.6-mc1.21plus.jar"
+filename = "pool-and-billiards-v1.3.8-mc1.21plus.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/mksguUIH/versions/P2b3Aoy2/pool-and-billiards-v1.3.6-mc1.21plus.jar"
+url = "https://cdn.modrinth.com/data/mksguUIH/versions/TX7reg0Z/pool-and-billiards-v1.3.8-mc1.21plus.jar"
 hash-format = "sha512"
-hash = "a598f583d9f7e5482c1731e1af2dd35643a504f290ae96b8141998b8a71db2575c9cdb3d85ca00771d78cac099cd35a09154ecc9df60e06afe063749167426c0"
+hash = "c33845a3d4091a8e9f0d3fc604bdb6173d18138827e77095d17e580746a48cda8036108c3fa19087dc75f442477b2aa26084a73619ccd06ceb0bea8c999fe5df"
 
 [update]
 [update.modrinth]
 mod-id = "mksguUIH"
-version = "P2b3Aoy2"
+version = "TX7reg0Z"

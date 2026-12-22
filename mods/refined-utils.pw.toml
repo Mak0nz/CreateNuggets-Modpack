@@ -1,0 +1,13 @@
+name = "Refined Utils"
+filename = "refinedutils-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tivR3qya/versions/94TLzl9W/refinedutils-1.0.0.jar"
+hash-format = "sha512"
+hash = "94d0ed765fb3c6cd90f28f6b1220b5eb7448072829b8395e55065d12cd46d447aac998c31946dd1dfb6ec2ef048e39ad23a7a6a64529e5f787efeea3e1f35402"
+
+[update]
+[update.modrinth]
+mod-id = "tivR3qya"
+version = "94TLzl9W"

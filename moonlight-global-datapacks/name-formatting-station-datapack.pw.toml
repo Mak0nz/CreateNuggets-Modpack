@@ -1,13 +1,13 @@
 name = "Name Formatting Station Datapack"
-filename = "name_formatting_station_v2.8.zip"
+filename = "name_formatting_station_v2.10.zip"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "57e499fd71d85fd63cf8dae69eb05b3076ccabf3"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/1s7zUX2O/versions/2TZakZoi/name_formatting_station_v2.10.zip"
+hash-format = "sha512"
+hash = "0c9832aa04bafb636a4099a535f68ba75a41a70233a54f7dc141e589badc393d4d4b3bbfa80b94f10aa89a8897de9181b661b64d081f66d59e9f6e5e081917ea"
 
 [update]
-[update.curseforge]
-file-id = 7100306
-project-id = 689940
+[update.modrinth]
+mod-id = "1s7zUX2O"
+version = "2TZakZoi"

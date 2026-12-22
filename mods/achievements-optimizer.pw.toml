@@ -1,13 +1,13 @@
 name = "Achievements Optimizer"
-filename = "AchievementOptimizer-neoforge-1.21.1-2.1.0.jar"
+filename = "AchievementOptimizer-neoforge-1.21.1-3.0.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/SvXrP8rT/versions/qHMtEGz4/AchievementOptimizer-neoforge-1.21.1-2.1.0.jar"
+url = "https://cdn.modrinth.com/data/SvXrP8rT/versions/bgOuoTrA/AchievementOptimizer-neoforge-1.21.1-3.0.0.jar"
 hash-format = "sha512"
-hash = "534b4ded2849793359afc447a910065f294c69a5a4042ed4b2cb3ab542f2c87ffd667a23565d36677ad443ce1cb5373f2a1ff346eda0869103bb238797555dfd"
+hash = "2f5635500b72a8a081eb625283aeea5043f2236c114ec9276d239b48d79bf8d52a82575e1e3b55fb52800a553cfad52ba8c3febb810023067ab0f256d7650d69"
 
 [update]
 [update.modrinth]
 mod-id = "SvXrP8rT"
-version = "qHMtEGz4"
+version = "bgOuoTrA"

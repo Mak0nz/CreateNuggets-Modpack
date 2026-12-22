@@ -1,0 +1,149 @@
+#.
+#Enable or disable individual Create villager professions
+[professions]
+	#.
+	#World reload may be needed for existing villagers to update.
+	enableAndesiteWorker = true
+	#.
+	#World reload may be needed for existing villagers to update.
+	enableBrassworker = true
+	#.
+	#World reload may be needed for existing villagers to update.
+	enableCopperworker = true
+	#.
+	#World reload may be needed for existing villagers to update.
+	enableMiner = true
+
+#.
+#Per-villager trade cost multipliers by trade level (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+[trades]
+
+	#.
+	#Trade input cost multipliers for Andesite Worker (levels 1 to 5)
+	[trades.andesiteWorker]
+		#.
+		#.
+		#Input cost multiplier for Level 1 (Novice) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l1 = 1.0
+		#.
+		#Input cost multiplier for Level 2 (Apprentice) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l2 = 1.0
+		#.
+		#Input cost multiplier for Level 3 (Journeyman) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l3 = 1.0
+		#.
+		#Input cost multiplier for Level 4 (Expert) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l4 = 1.0
+		#.
+		#Input cost multiplier for Level 5 (Master) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l5 = 1.0
+
+	#.
+	#Trade input cost multipliers for Brass Worker (levels 1 to 5)
+	[trades.brassworker]
+		#.
+		#.
+		#Input cost multiplier for Level 1 (Novice) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l1 = 1.0
+		#.
+		#Input cost multiplier for Level 2 (Apprentice) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l2 = 1.0
+		#.
+		#Input cost multiplier for Level 3 (Journeyman) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l3 = 1.0
+		#.
+		#Input cost multiplier for Level 4 (Expert) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l4 = 1.0
+		#.
+		#Input cost multiplier for Level 5 (Master) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l5 = 1.0
+
+	#.
+	#Trade input cost multipliers for Copper Worker (levels 1 to 5)
+	[trades.copperworker]
+		#.
+		#.
+		#Input cost multiplier for Level 1 (Novice) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l1 = 1.0
+		#.
+		#Input cost multiplier for Level 2 (Apprentice) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l2 = 1.0
+		#.
+		#Input cost multiplier for Level 3 (Journeyman) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l3 = 1.0
+		#.
+		#Input cost multiplier for Level 4 (Expert) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l4 = 1.0
+		#.
+		#Input cost multiplier for Level 5 (Master) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l5 = 1.0
+
+	#.
+	#Trade input cost multipliers for Miner (levels 1 to 5)
+	[trades.miner]
+		#.
+		#.
+		#Input cost multiplier for Level 1 (Novice) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l1 = 1.0
+		#.
+		#Input cost multiplier for Level 2 (Apprentice) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l2 = 1.0
+		#.
+		#Input cost multiplier for Level 3 (Journeyman) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l3 = 1.0
+		#.
+		#Input cost multiplier for Level 4 (Expert) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l4 = 1.0
+		#.
+		#Input cost multiplier for Level 5 (Master) trades (1.0 = default, 0.5 = half cost, 2.0 = double cost).
+		# Default: 1.0
+		# Range: 0.10000000149011612 ~ 10.0
+		l5 = 1.0
+
+#.
+#Welcome chat message and popup settings
+[messages]
+	#.
+	#Enable or disable the first-join welcome message in chat.
+	enableWelcomeMessage = false
+	#.
+	#Enable or disable the Better Lib welcome popup screen.
+	enableWelcomePopup = false

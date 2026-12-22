@@ -1,13 +1,13 @@
 name = "Better Library"
-filename = "better_lib-neoforge-1.21.1-1.0.111.jar"
+filename = "better_lib-neoforge-1.21.1-1.0.113.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/2x0ULgTj/versions/AmVIVNAC/better_lib-neoforge-1.21.1-1.0.111.jar"
+url = "https://cdn.modrinth.com/data/2x0ULgTj/versions/Tj8g4uLA/better_lib-neoforge-1.21.1-1.0.113.jar"
 hash-format = "sha512"
-hash = "b44c131c4572bc8c1a3f21717ca510ab653df0b4504614896a69ffebd29cce064576cda6f47e9f811f5c5e3cceb08e2cc2044bc6c1ff85e34737cc9e45800d14"
+hash = "21f6fa0d15c603a44468da04d5490910d706dea2553782a2f72ab516c834d37c8774d807b60ace0362c5350b4bcb842bc5fb7beb4c5ac93e864a522f2755e91f"
 
 [update]
 [update.modrinth]
 mod-id = "2x0ULgTj"
-version = "AmVIVNAC"
+version = "Tj8g4uLA"

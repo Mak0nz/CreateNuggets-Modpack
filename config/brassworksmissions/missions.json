@@ -36,18 +36,14 @@
       },
       "reward": {
         "minAmount": 2,
-        "maxAmount": 6
+        "maxAmount": 5
       }
     },
     {
       "id": "brassworksmissions:reach_experience_level",
       "category": 0,
       "weight": 4.0,
-      "titles": [
-        "Level Up!",
-        "Experienced Adventurer",
-        "Knowledge Seeker"
-      ],
+      "titles": ["Level Up!", "Experienced Adventurer", "Knowledge Seeker"],
       "requirement": {
         "requirementType": "level",
         "item": "create:experience_nugget",
@@ -63,11 +59,7 @@
       "id": "brassworksmissions:use_totem",
       "category": 0,
       "weight": 4.0,
-      "titles": [
-        "Death Defier",
-        "Cheating Fate",
-        "Undying Loyalty"
-      ],
+      "titles": ["Death Defier", "Cheating Fate", "Undying Loyalty"],
       "requirement": {
         "requirementType": "count",
         "item": "minecraft:totem_of_undying",
@@ -107,8 +99,8 @@
         "maxAmount": 20
       },
       "reward": {
-        "minAmount": 1,
-        "maxAmount": 4
+        "minAmount": 2,
+        "maxAmount": 5
       }
     },
     {
@@ -145,8 +137,8 @@
         "maxAmount": 1
       },
       "reward": {
-        "minAmount": 4,
-        "maxAmount": 6
+        "minAmount": 3,
+        "maxAmount": 5
       }
     },
     {
@@ -221,8 +213,8 @@
         "maxAmount": 7
       },
       "reward": {
-        "minAmount": 8,
-        "maxAmount": 16
+        "minAmount": 4,
+        "maxAmount": 8
       }
     },
     {
@@ -266,7 +258,7 @@
         "maxAmount": 10
       },
       "reward": {
-        "minAmount": 3,
+        "minAmount": 2,
         "maxAmount": 4
       }
     },
@@ -491,7 +483,7 @@
         "maxAmount": 128
       },
       "reward": {
-        "minAmount": 1,
+        "minAmount": 2,
         "maxAmount": 4
       }
     },
@@ -605,8 +597,8 @@
         "maxAmount": 1024
       },
       "reward": {
-        "minAmount": 7,
-        "maxAmount": 15
+        "minAmount": 6,
+        "maxAmount": 12
       }
     },
     {
@@ -632,7 +624,7 @@
         "maxAmount": 7000
       },
       "reward": {
-        "minAmount": 1,
+        "minAmount": 2,
         "maxAmount": 4
       }
     },
@@ -713,8 +705,8 @@
         "maxAmount": 30000
       },
       "reward": {
-        "minAmount": 2,
-        "maxAmount": 5
+        "minAmount": 3,
+        "maxAmount": 8
       }
     },
     {
@@ -767,8 +759,8 @@
         "maxAmount": 24
       },
       "reward": {
-        "minAmount": 3,
-        "maxAmount": 6
+        "minAmount": 2,
+        "maxAmount": 5
       }
     },
     {
@@ -794,8 +786,8 @@
         "maxAmount": 20000
       },
       "reward": {
-        "minAmount": 1,
-        "maxAmount": 4
+        "minAmount": 2,
+        "maxAmount": 5
       }
     },
     {
@@ -955,16 +947,10 @@
       "category": 2,
       "type": "brassworksmissions:break_block",
       "weight": 2.0,
-      "titles": [
-        "Deep Diamond Excavation",
-        "Prospector\u0027s Contract"
-      ],
+      "titles": ["Deep Diamond Excavation", "Prospector\u0027s Contract"],
       "requirement": {
         "requirementType": "block",
-        "item": [
-          "minecraft:diamond_ore",
-          "minecraft:deepslate_diamond_ore"
-        ],
+        "item": ["minecraft:diamond_ore", "minecraft:deepslate_diamond_ore"],
         "minAmount": 4,
         "maxAmount": 12
       },
@@ -987,10 +973,7 @@
       "category": 2,
       "type": "brassworksmissions:kill_entity",
       "weight": 2.0,
-      "titles": [
-        "Nether Hunting Contract",
-        "Hostile Territory"
-      ],
+      "titles": ["Nether Hunting Contract", "Hostile Territory"],
       "requirement": {
         "requirementType": "entity",
         "item": [
@@ -1019,16 +1002,10 @@
       "category": 2,
       "type": "brassworksmissions:craft_item",
       "weight": 2.0,
-      "titles": [
-        "Diamond Tool Order",
-        "Masterwork Commission"
-      ],
+      "titles": ["Diamond Tool Order", "Masterwork Commission"],
       "requirement": {
         "requirementType": "item",
-        "item": [
-          "minecraft:diamond_pickaxe",
-          "minecraft:diamond_axe"
-        ],
+        "item": ["minecraft:diamond_pickaxe", "minecraft:diamond_axe"],
         "minAmount": 1,
         "maxAmount": 2
       },
@@ -1037,10 +1014,7 @@
         "maxAmount": 12,
         "mode": "progressive"
       },
-      "recipes": [
-        "minecraft:diamond_pickaxe",
-        "minecraft:diamond_axe"
-      ],
+      "recipes": ["minecraft:diamond_pickaxe", "minecraft:diamond_axe"],
       "availabilityRequirements": [
         {
           "type": "brassworksmissions:advancement",
@@ -1055,10 +1029,7 @@
       "category": 0,
       "type": "brassworksmissions:place_block",
       "weight": 2.0,
-      "titles": [
-        "Masonry Contract",
-        "Fortification Project"
-      ],
+      "titles": ["Masonry Contract", "Fortification Project"],
       "requirement": {
         "requirementType": "block",
         "item": [
@@ -1088,10 +1059,7 @@
       "category": 2,
       "type": "brassworksmissions:mix_item",
       "weight": 2.0,
-      "titles": [
-        "Industrial Brass Order",
-        "Factory Alloy Quota"
-      ],
+      "titles": ["Industrial Brass Order", "Factory Alloy Quota"],
       "requirement": {
         "requirementType": "item",
         "item": "create:brass_ingot",
@@ -1100,7 +1068,7 @@
       },
       "reward": {
         "minAmount": 6,
-        "maxAmount": 14,
+        "maxAmount": 12,
         "mode": "progressive"
       }
     },
@@ -1109,10 +1077,7 @@
       "category": 2,
       "type": "brassworksmissions:travel_by_chain_conveyor",
       "weight": 2.0,
-      "titles": [
-        "Long-Distance Logistics",
-        "Chain Conveyor Marathon"
-      ],
+      "titles": ["Long-Distance Logistics", "Chain Conveyor Marathon"],
       "requirement": {
         "requirementType": "distance",
         "item": "create:wrench",
@@ -1120,8 +1085,8 @@
         "maxAmount": 5000
       },
       "reward": {
-        "minAmount": 7,
-        "maxAmount": 15,
+        "minAmount": 6,
+        "maxAmount": 12,
         "mode": "progressive"
       }
     }

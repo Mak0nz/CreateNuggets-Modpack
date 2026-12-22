@@ -1,0 +1,13 @@
+name = "Immersive Seasons"
+filename = "immersive_seasons-neoforge-3.0.4+1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/kuvkkZCQ/versions/E0tXB7M4/immersive_seasons-neoforge-3.0.4%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "1afd8a741fa497b32c97d83a36ad1028fb3f753b4d260796200d37c4a0d19cad52191d84b869198b61b38eeb5898b1d82aa5f8a32bc1c5cc9213fc050081640f"
+
+[update]
+[update.modrinth]
+mod-id = "kuvkkZCQ"
+version = "E0tXB7M4"

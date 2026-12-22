@@ -1,13 +1,13 @@
 name = "Horseman"
-filename = "horseman-neoforge-1.21.1-1.5.13.jar"
+filename = "horseman-neoforge-1.21.1-1.5.15.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qIv5FhAA/versions/jJ93aLVn/horseman-neoforge-1.21.1-1.5.13.jar"
+url = "https://cdn.modrinth.com/data/qIv5FhAA/versions/DIRZhymX/horseman-neoforge-1.21.1-1.5.15.jar"
 hash-format = "sha512"
-hash = "3a8aea3f060d4d4978499ad321deae4181b855a4572a3b2b8b3db82f0cb54996c895d95bdfb39dbbfc3584dbd9204c6984bba5f2e7faf895e2984b6e38d81e25"
+hash = "e41956a2b0f0e6f1ccd6078502799c11fab694546fea3ace4a2a8dfa1303e3ca89f70031ccfbc99bd6055389a37ce4ff9f597c46c3e79413b4be7213decfc43a"
 
 [update]
 [update.modrinth]
 mod-id = "qIv5FhAA"
-version = "jJ93aLVn"
+version = "DIRZhymX"

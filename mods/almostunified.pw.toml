@@ -1,13 +1,13 @@
 name = "Almost Unified"
-filename = "almostunified-neoforge-1.21.1-1.4.2.jar"
+filename = "almostunified-neoforge-1.21.1-1.5.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/sdaSaQEz/versions/e8iYxxI3/almostunified-neoforge-1.21.1-1.4.2.jar"
+url = "https://cdn.modrinth.com/data/sdaSaQEz/versions/EFuxmU6A/almostunified-neoforge-1.21.1-1.5.0.jar"
 hash-format = "sha512"
-hash = "82ddfb82b86dcbf62c729ebbb2ed571bf284d31a8ad494b7e10db2da24a87e7887969e6092b78e79053ea0279c75de58dc548d30eca6ba60c2816a9bd3e436fd"
+hash = "80b8bbeb3e04a1899c78d27b06708a4022f9fe69659c432c9f903eecb022b32981ad6159b33022c626e9eda8c14317e040ed7fb0bc628e2b8f757315e8f466ab"
 
 [update]
 [update.modrinth]
 mod-id = "sdaSaQEz"
-version = "e8iYxxI3"
+version = "EFuxmU6A"

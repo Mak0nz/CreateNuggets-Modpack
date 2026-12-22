@@ -1,12 +1,13 @@
 name = "BaguetteLib"
-side = "both"
-filename = "baguettelib-1.21.1-NeoForge-2.0.7.jar"
-
-[update.modrinth]
-mod-id = "OfKzpbRU"
-version = "5RiJQA1Z"
+filename = "baguettelib-1.21.1-NeoForge-2.0.9.jar"
+side = "server"
 
 [download]
+url = "https://cdn.modrinth.com/data/OfKzpbRU/versions/uo6luGMV/baguettelib-1.21.1-NeoForge-2.0.9.jar"
 hash-format = "sha512"
-url = "https://cdn.modrinth.com/data/OfKzpbRU/versions/5RiJQA1Z/baguettelib-1.21.1-NeoForge-2.0.7.jar"
-hash = "1597bd4c6b610a3d9c2d01bacc94a34133b25ec0e3897771155a988cb0c6908289953f8f9ab86156ce8ad9b1dcf71751f1c10fabdc400b0cac0c4ea6b5c9e274"
+hash = "9723caab41bd0ae61a1a687853530ff7533099ba9d906f13f4989e70dd9695bc19d5a0dc3d6b185582038868c8252335af583398f9b49aace31c215ad2bbd948"
+
+[update]
+[update.modrinth]
+mod-id = "OfKzpbRU"
+version = "uo6luGMV"

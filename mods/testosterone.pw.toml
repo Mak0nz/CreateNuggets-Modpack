@@ -1,13 +1,13 @@
 name = "Create: Testosterone"
-filename = "testosterone-2.1.1.jar"
+filename = "testosterone-2.1.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/pIwmV2xi/versions/rxacUPqq/testosterone-2.1.1.jar"
+url = "https://cdn.modrinth.com/data/pIwmV2xi/versions/UQYh8nwc/testosterone-2.1.2.jar"
 hash-format = "sha512"
-hash = "c6e1328b542052c0651fd3c3cd76d33224ce191f7121dda187246f63a51c69b28f5ce8f2bdc0471d94218e00ad0ce0584149d7469fe09e14515dde6be56fccf1"
+hash = "7e2f233118e2f3ac3eddef0840c1e5a165c7cd1a8df9d33c98d383a9f793ad04068c23cd4f72aeac7fd9b18a40759566b0317fd1c2658c9b440fc0e8f6248d5e"
 
 [update]
 [update.modrinth]
 mod-id = "pIwmV2xi"
-version = "rxacUPqq"
+version = "UQYh8nwc"

@@ -1,13 +1,13 @@
 name = "Not Enough Glyphs"
-filename = "not_enough_glyphs-1.21.1-4.6.2.jar"
+filename = "not_enough_glyphs-1.21.1-4.6.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/WgAFDDv0/versions/PECvNoZU/not_enough_glyphs-1.21.1-4.6.2.jar"
+url = "https://cdn.modrinth.com/data/WgAFDDv0/versions/6KubeD5s/not_enough_glyphs-1.21.1-4.6.4.jar"
 hash-format = "sha512"
-hash = "5e91115ba3144f90b5e7d55d75d6fc175d0d6c3a9cc36a53b8989a48fa13532d0efa60952edecb52d5fac3f7b5f1d183cba13f56a2b35cef453b68bd116d021b"
+hash = "a64bbc10b33fbc78cdf23997fef3f8a82827c1da9f811428eb72dc5cf36310e3bde875ab47d74b4d6db7abfa323f707566c5b852f207ba0f28e004dea1c22c22"
 
 [update]
 [update.modrinth]
 mod-id = "WgAFDDv0"
-version = "PECvNoZU"
+version = "6KubeD5s"

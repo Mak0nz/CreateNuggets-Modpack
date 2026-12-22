@@ -17,6 +17,9 @@ ServerEvents.recipes((event) => {
     "minecraft:dripstone_block",
   );
 
+  event.shapeless("quark:limestone", "create:limestone");
+  event.shapeless("create:limestone", "quark:limestone");
+
   event.shapeless("biomesoplenty:white_sand", [
     "minecraft:sand",
     "minecraft:white_dye",

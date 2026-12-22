@@ -1,13 +1,13 @@
-name = "Create Train Utilities (Create Train Doors)"
-filename = "trainutilities-neoforge-3.1.0.jar"
+name = "Create Train Doors (Create Train Utilities)"
+filename = "create-train-doors-neoforge-4.0.0-beta.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/kVIxLqso/versions/MeF3ulWd/trainutilities-neoforge-3.1.0.jar"
+url = "https://cdn.modrinth.com/data/kVIxLqso/versions/iHcxxgWV/create-train-doors-neoforge-4.0.0-beta.2.jar"
 hash-format = "sha512"
-hash = "a892b0b06947830c01639ac1ecc026b6d974a73911589061c560216a8f3e82de9a8e7794c88d594a37fc39aed77f1e94500bf29b953be1dd7bd51880adf1ae79"
+hash = "7921bde28825a2d406a1db134263a599ef944034d60c53e984b115b325d1cdfad5308b23194d1563388e15697a6419c3f62827583612f101b62610acd3f11b0a"
 
 [update]
 [update.modrinth]
 mod-id = "kVIxLqso"
-version = "MeF3ulWd"
+version = "iHcxxgWV"

@@ -1,0 +1,13 @@
+name = "Create: Decals"
+filename = "createdecals-neoforge-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "13fc328c878dd118e9b89a8f1d271302880bacbe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10284516
+project-id = 1820909

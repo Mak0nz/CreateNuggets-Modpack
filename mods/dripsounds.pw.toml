@@ -1,13 +1,13 @@
 name = "Drip Sounds"
-filename = "Drip Sounds-0.6.3+1.21.8-NeoForge.jar"
+filename = "Drip Sounds-0.6.4+1.21.8-NeoForge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/T8MMXTpr/versions/wA7GjiYi/Drip%20Sounds-0.6.3%2B1.21.8-NeoForge.jar"
+url = "https://cdn.modrinth.com/data/T8MMXTpr/versions/o7SPBM3U/Drip%20Sounds-0.6.4%2B1.21.8-NeoForge.jar"
 hash-format = "sha512"
-hash = "b0e36ae5590203f680da467891d133d0690955d2ce9cac18465e71c2cf002060da6734ed94e5798119cb67c3dda2b2d1713f35b99072f05b81c3c79493c92f57"
+hash = "5cf36fad4f0709a44f749e7a75c2db5e10f6b922a0e24a253b0d0ef45af739ef31d8559b78ee829c60f33e49f54a38b4c1bb249e42da4e61ab5c4dbfc3b33b1f"
 
 [update]
 [update.modrinth]
 mod-id = "T8MMXTpr"
-version = "wA7GjiYi"
+version = "o7SPBM3U"

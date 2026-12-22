@@ -1,13 +1,13 @@
 name = "Cynosure"
-filename = "cynosure-1.0.3-neoforge-1.21.1.jar"
+filename = "cynosure-1.0.7-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4JVfdODB/versions/lpFSq579/cynosure-1.0.3-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/4JVfdODB/versions/SHD3lzIo/cynosure-1.0.7-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "4a00a8031a47fd1ab76f04fbc6cda4a512c87571e7adf80d548f1733952ae8df172dba0ab88af3395bcb0772283b766b5d639386279cb2fbd3519beeefca8f04"
+hash = "d817440e199f6a928e9a17b753e80a44215c0078cd6c4ff3d4730082fb962d55d70937ef3c860a9a17dea6c00cd7e3b414f8c1e7f7ee4f223fa5ec3b09088580"
 
 [update]
 [update.modrinth]
 mod-id = "4JVfdODB"
-version = "lpFSq579"
+version = "SHD3lzIo"

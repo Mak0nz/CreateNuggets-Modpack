@@ -1,0 +1,13 @@
+name = "Create: Filters Anywhere"
+filename = "createfiltersanywhere-1.21.1-2.8.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1WQdyUFV/versions/7XWamjKE/createfiltersanywhere-1.21.1-2.8.0.jar"
+hash-format = "sha512"
+hash = "06b670be5e39257b754d1c5264976526115b55382c74c615d17abd2f23b771b30c0df9780c7c89d5ced36d57cd51ee845c969a78dfd75021fbf6a34d6923c6c1"
+
+[update]
+[update.modrinth]
+mod-id = "1WQdyUFV"
+version = "7XWamjKE"
