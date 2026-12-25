@@ -1,13 +1,13 @@
 name = "Supplementaries"
-filename = "supplementaries-1.21.1-4.1.7-neoforge.jar"
+filename = "supplementaries-1.21.1-4.1.8-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/GwU2U74d/supplementaries-1.21.1-4.1.7-neoforge.jar"
+url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/MpRgZvM7/supplementaries-1.21.1-4.1.8-neoforge.jar"
 hash-format = "sha512"
-hash = "71f8ff9daaa5f7e260802999b6463c47fb34d024ebd2be4052e1fc0af82b989ebec3c2b92d14cf3f50cdeb1e1f75e2621840db2c6f64373455af8058faf789f2"
+hash = "4b7b367d85bf0f60485b4743421c52bdc02982aa0de1b5ae66f815651e9f334507f810eb795766ca8f3ba2532209bc814d0aff1c87e76cf2dceef89132f98762"
 
 [update]
 [update.modrinth]
 mod-id = "fFEIiSDQ"
-version = "GwU2U74d"
+version = "MpRgZvM7"

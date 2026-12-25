@@ -1,0 +1,7 @@
+{
+  "values": {
+    "minecraft:lava": { "burn_time": 12000 },
+    "createaddition:bioethanol": { "burn_time": 16000 },
+    "immersiveengineering:biodiesel": { "burn_time": 16000 }
+  }
+}

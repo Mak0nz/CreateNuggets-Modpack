@@ -1,13 +1,13 @@
 name = "MineColonies"
-filename = "minecolonies-1.1.1448-1.21.1-snapshot.jar"
+filename = "minecolonies-1.1.1457-1.21.1-snapshot.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a170324115b3fe4840342067837c6caff076c33f"
+hash = "853ce80f90d4bdc63da15f6fa3e3dcbd0def4a39"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10441661
+file-id = 10564905
 project-id = 245506

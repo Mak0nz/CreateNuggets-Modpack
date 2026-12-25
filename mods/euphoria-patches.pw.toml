@@ -1,13 +1,13 @@
 name = "Euphoria Patches"
-filename = "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar"
+filename = "EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/4H6sumDB/versions/f3XBhmT4/EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/4H6sumDB/versions/F4NUkycu/EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar"
 hash-format = "sha512"
-hash = "1f37f9920fc76581b94a50bc810e3cf88239c865a5e38596d32c94519f4b7171354eb43d26853dce8e446d511654b280ad0dfd0c1762baf7b4be9bf2207db208"
+hash = "d68e76e2e49288b7661efb2c75900774d40652fe1deec4a1ac5bb24694479dbc7025af49cf432542408fdb69b45a46f252971786102506213d3e4844b9b7da03"
 
 [update]
 [update.modrinth]
 mod-id = "4H6sumDB"
-version = "f3XBhmT4"
+version = "F4NUkycu"

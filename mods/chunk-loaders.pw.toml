@@ -1,13 +1,13 @@
 name = "Chunk Loaders"
-filename = "chunkloaders-1.2.9-neoforge-mc1.21.jar"
+filename = "chunkloaders-1.3.0-neoforge-mc1.21.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/t1VgucWo/versions/lVVhQRyh/chunkloaders-1.2.9-neoforge-mc1.21.jar"
+url = "https://cdn.modrinth.com/data/t1VgucWo/versions/61W2S4yB/chunkloaders-1.3.0-neoforge-mc1.21.jar"
 hash-format = "sha512"
-hash = "3cd043e66f5b8fbbf81ae690d4d76fc9f11088e3b0e1c7a3693d3dee5d089ab10e787eab80132857d0c42b67f08f5566ebc0dd37b89e64063c7d9ba1592b7cee"
+hash = "575c93807e97ea2bcd053b6d42873e4ac4e14408c53e53bd91f387849754682c094f40255a4b8ca76c9a41d7067211d152ce77792aff142d07dc9be790d28297"
 
 [update]
 [update.modrinth]
 mod-id = "t1VgucWo"
-version = "lVVhQRyh"
+version = "61W2S4yB"

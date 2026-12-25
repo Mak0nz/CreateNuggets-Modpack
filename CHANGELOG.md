@@ -1,3 +1,46 @@
+## 26.12.25
+
+**Removed:**
+
+- Refined Utils
+
+**Updated:**
+
+- SuperMartijn642's Core Lib 1.1.29.1
+- Decorative Blocks Reborn 6.0.3
+- Moonlight Lib 3.9.7
+- Euphoria Patches 1.11.8-r5.10.1
+- C: Avionics 0.8.3
+- C Railways navigator 0.10.2
+- Collective 9.8
+- Distant Horizons 3.5.0
+- Immersive Paintings 0.8.3
+- Chunk Loaders 1.3.0
+- Fusion 1.3.18.1
+- ETF 7.2.11
+- EMF 3.3.17
+- Carry On 2.2.8
+- AmbientSounds 6.4.1
+- DragonLib 3.1.1
+- ModernFix 5.29.1
+- EntityJs 1.5.5
+- C: Enchantment Industry 2.5.4c
+- C: Bitterballen 1.1.1
+- Let's Do Vinery 1.5.7
+- Wood Good 2.11.65
+- Refined Storage 2.0.11
+- MezzConfig 0.7.6
+- Immersive Optimization 0.3.1
+- Durability Tooltip 1.3.0
+- Ping Wheel 1.13.1
+- Supplementaries 4.1.8
+- Structorize 1.0.840
+- MineColonies 1.1.1457
+
+**Added:**
+
+- Let's Do Foundation 1.1.3
+
 ## 26.12.22
 
 **Fixes:**

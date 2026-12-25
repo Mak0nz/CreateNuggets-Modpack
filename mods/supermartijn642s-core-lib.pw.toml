@@ -1,13 +1,13 @@
 name = "SuperMartijn642's Core Lib"
-filename = "supermartijn642corelib-1.1.29-neoforge-mc1.21.jar"
+filename = "supermartijn642corelib-1.1.29.1-neoforge-mc1.21.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/rOUBggPv/versions/lmrx7kcu/supermartijn642corelib-1.1.29-neoforge-mc1.21.jar"
+url = "https://cdn.modrinth.com/data/rOUBggPv/versions/dHxKMItg/supermartijn642corelib-1.1.29.1-neoforge-mc1.21.jar"
 hash-format = "sha512"
-hash = "a11cd073cabf7131d961f8d5ed497bae952138436bbbff40e4cf48b60f32e76d0a6c3d98ebc22a66e757278853ce4997ea0b80c2d9dc14ba0cba0936ee9ca8a5"
+hash = "4ec07ba176658201b1f74fbc44f6c11768838f312b6cb86af68ceadc0e8432cc873ef068bb0c58c6552ceee3330b593d761832f8752ca0e6f54f6fe37f54b100"
 
 [update]
 [update.modrinth]
 mod-id = "rOUBggPv"
-version = "lmrx7kcu"
+version = "dHxKMItg"

@@ -1,13 +1,13 @@
 name = "MezzConfig"
-filename = "mezz_config-1.21.1-neoforge-0.7.5-standalone.jar"
+filename = "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/sCHar43R/mezz_config-1.21.1-neoforge-0.7.5-standalone.jar"
+url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/SRjy4ICI/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar"
 hash-format = "sha512"
-hash = "e5fb93eee880265336bfc5335aaf1cb85b190ec2f968410fdc0b16734cced01dc4952a7cbbeb41009a287eaf43d1587c63f13dde5dab24d9ba3151c011a3fb5a"
+hash = "66c19ab4325f1e1291ec9e1c8b3c8b66c6f8deac45084eba4d2b8a4b9d1e22e4365da68963e489cf66a6fc9a8c8858b2eb09ef0ab8c18bd9ccd5d507dbd10396"
 
 [update]
 [update.modrinth]
 mod-id = "7tEfOcA7"
-version = "sCHar43R"
+version = "SRjy4ICI"

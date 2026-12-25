@@ -1,13 +1,13 @@
 name = "Immersive Optimization"
-filename = "immersive_optimization-neoforge-1.21.1-0.3.0.jar"
+filename = "immersive_optimization-neoforge-1.21.1-0.3.1.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/vNZgQmjg/versions/8pYXaw9M/immersive_optimization-neoforge-1.21.1-0.3.0.jar"
+url = "https://cdn.modrinth.com/data/vNZgQmjg/versions/dBScoZKj/immersive_optimization-neoforge-1.21.1-0.3.1.jar"
 hash-format = "sha512"
-hash = "6f5e1ba9563ba95dca4b888e26e8392f6f35678082b0cbca1fc4f688658d1f7af3127b8a88b0bde8f0545bd2ccdd6f30e0df1d0ffbf0b8462c9d3656aeca7ffd"
+hash = "a4a8a764cd5cd245ad72c3d1e8eade11ddf14160e030ca4f8176445af5a824985703f22f05ffe84a3b746b268373d799e3b286c7fbe562ee8009e436b36b10f8"
 
 [update]
 [update.modrinth]
 mod-id = "vNZgQmjg"
-version = "8pYXaw9M"
+version = "dBScoZKj"

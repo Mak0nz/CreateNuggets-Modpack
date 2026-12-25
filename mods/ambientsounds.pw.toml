@@ -1,13 +1,13 @@
 name = "AmbientSounds"
-filename = "AmbientSounds_NEOFORGE_v6.4.0_mc1.21.1.jar"
+filename = "AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/fM515JnW/versions/GD4tf1mz/AmbientSounds_NEOFORGE_v6.4.0_mc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/fM515JnW/versions/T5hbW7m4/AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar"
 hash-format = "sha512"
-hash = "875a9cf07b79ac73f64590a19f8b852f22ef76b0668cb34c821632f8cd798f96d90b8e02bd84cf50978e328a2cfd70a797279bdc785cfeece21a4bcaf2f8a696"
+hash = "f423d37e95c82f29c24c1c6983304989f49ed74566aa134f64841062b5621aa0e59bcf40891785d390768f16adc0cf360192eb8d3b1399441b0bafd288525706"
 
 [update]
 [update.modrinth]
 mod-id = "fM515JnW"
-version = "GD4tf1mz"
+version = "T5hbW7m4"

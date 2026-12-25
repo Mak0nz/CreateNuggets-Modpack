@@ -1,13 +1,13 @@
 name = "EntityJS"
-filename = "entityjs-1.5.4.jar"
+filename = "entityjs-1.5.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OvPZ16yX/versions/5QzGPSaU/entityjs-1.5.4.jar"
+url = "https://cdn.modrinth.com/data/OvPZ16yX/versions/8yPBdjZ2/entityjs-1.5.5.jar"
 hash-format = "sha512"
-hash = "f38fe41f0a44a3faf9f678431f94e300e33ece8ad2c13e72b793b629941d71e0fc54eb721bc040054e9ce8576f1cb25ca2f0efa67d1cd0542686b3cfde33c9dd"
+hash = "3b8cae90f2ecf9fb762a83fd62f5b21b1b57bf213e3080bab2644d12dc398e21945ea19f502d321f4e9f2012d41cc90f87d97037f52bd0ad2f3c4c02e7100218"
 
 [update]
 [update.modrinth]
 mod-id = "OvPZ16yX"
-version = "5QzGPSaU"
+version = "8yPBdjZ2"
